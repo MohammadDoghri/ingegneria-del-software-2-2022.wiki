@@ -22,6 +22,7 @@ Definizione di Done:
 * Il codice deve essere condiviso su github
 
 Sprint #1:
+
 https://docs.google.com/spreadsheets/d/1vbXQQnv6DBWDA3S-jbGIcikTsy4XTv8VRhtxFayY_m0/edit#gid=1999118864
 
 https://docs.google.com/spreadsheets/d/11u_DhXQGn1Gd7SKoFgEUlVYxZIOCa48T1QZ36RgCx4M/edit#gid=2140256948
