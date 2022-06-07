@@ -21,11 +21,18 @@ Definizione di Done:
 * Le richieste delle user stories devono essere soddisfatte almeno in modo essenziale
 * Il codice deve essere condiviso su github
 
-Sprint #1:
+
 
 https://docs.google.com/spreadsheets/d/1vbXQQnv6DBWDA3S-jbGIcikTsy4XTv8VRhtxFayY_m0/edit?usp=sharing
 
 https://docs.google.com/spreadsheets/d/11u_DhXQGn1Gd7SKoFgEUlVYxZIOCa48T1QZ36RgCx4M/edit?usp=sharing
 
+Heroku:
+https://dashboard.heroku.com/apps/murmuring-eyrie-15027
+https://dashboard.heroku.com/apps/afternoon-tor-47877
 
+Apiary:
+https://is23.docs.apiary.io/
 
+Secondo directory:
+https://github.com/AlessandroPerez/IngeneriaDelSoftware2021-21Frontend
